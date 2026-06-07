@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Page Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compare Acme Plans pricing and features">
+    <title>Acme Plans - Pricing Comparison</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .site-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        nav {
+            margin-bottom: 1rem;
+        }
+
+        nav a {
+            margin-right: 1.5rem;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #667eea;
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 2rem;
+        }
+
+        caption {
+            font-size: 16px;
+            font-weight: 600;
+            text-align: left;
+            padding: 1rem 0;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        thead {
+            background: #f5f5f5;
+            font-weight: 600;
+        }
+
+        th {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            text-align: left;
+        }
+
+        td {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            text-align: left;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #fafafa;
+        }
+
+        /* Merged cell styling */
+        .features-note {
+            background: #f9f9f9;
+            font-size: 14px;
+            color: #666;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        /* Highlight important rows */
+        .highlight-row {
+            background: #fffef0;
+            font-weight: 500;
+        }
+
+        footer {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-top: 2rem;
+        }
+
+        /* Accessibility improvements */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Semantic Header Section -->
+    <header>
+        <h1 class="site-title">Acme Plans</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main>
+        <h2 class="section-title">Plan Comparison</h2>
+
+        <!-- Semantic Table with Accessibility Features -->
+        <table>
+            <!-- Caption: Names what is being compared -->
+            <caption>Comparison of Acme subscription plans showing storage, project limits, and support options
+            </caption>
+
+            <!-- Table Head: Column Headers -->
+            <thead>
+                <tr>
+                    <!-- Empty header cell for plan names column -->
+                    <th scope="col">Plan</th>
+                    <!-- Column headers with scope="col" for screen readers -->
+                    <th scope="col">Storage</th>
+                    <th scope="col">Projects</th>
+                    <th scope="col">Support</th>
+                </tr>
+            </thead>
+
+            <!-- Table Body: Data Rows -->
+            <tbody>
+                <!-- Free Plan Row -->
+                <tr>
+                    <!-- Row header with scope="row" for screen readers -->
+                    <th scope="row">Free</th>
+                    <td>5 GB</td>
+                    <td>3</td>
+                    <td>Email</td>
+                </tr>
+
+                <!-- Pro Plan Row -->
+                <tr>
+                    <th scope="row">Pro</th>
+                    <td>100 GB</td>
+                    <td>25</td>
+                    <td>Priority Email</td>
+                </tr>
+
+                <!-- Business Plan Row -->
+                <tr>
+                    <th scope="row">Business</th>
+                    <td>1 TB</td>
+                    <td>Unlimited</td>
+                    <td>24/7 Phone</td>
+                </tr>
+
+                <!-- Merged Cell Row: Uses colspan to span all columns -->
+                <!-- This row shows information that applies to all plans -->
+                <tr class="features-note">
+                    <td colspan="4">All plans include SSL and daily backups</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <!-- Semantic Footer Section -->
+    <footer>
+        <p>&copy; 2026 Acme Plans. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
